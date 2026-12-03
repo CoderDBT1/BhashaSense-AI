@@ -522,7 +522,7 @@ elif page == "WSD Studio":
     #ENTER INPUT SENTENCE
     sentence = st.text_area(
         "Enter your Hindi sentence",
-        value="मैंने बैंक में नया खाता खोला।",
+        value="काल ने उसकी जिंदगी समाप्त कर दी",
         height=110
     )
 
