@@ -941,5 +941,5 @@ st.divider()
 
 st.caption(
     "BhashaSense AI | Hybrid Context-Aware Word Sense "
-    "Disambiguation | Academic Research Prototype"
+    "Disambiguation | Research Prototype By Debarshi"
 )
