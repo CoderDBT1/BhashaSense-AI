@@ -1,0 +1,4 @@
+﻿Model,Accuracy,Precision,Recall,F1-Score
+Statistical WSD,0.9,0.85,0.9,0.8666666666666666
+Transformer WSD,1.0,1.0,1.0,1.0
+Hybrid WSD,1.0,1.0,1.0,1.0
