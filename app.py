@@ -685,7 +685,7 @@ elif page == "Model Comparison":
 
     sentence = st.text_input(
         "Enter Hindi sentence",
-        "मैंने बैंक में नया खाता खोला।",
+        "काल ने उसकी जिंदगी समाप्त कर दी",
         key="comparison_sentence"
     )
 
